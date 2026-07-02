@@ -1,0 +1,14 @@
+torch
+torchaudio
+transformers
+librosa
+soundfile
+numpy
+pandas
+scikit-learn
+webrtcvad-wheels
+openai-whisper
+onnx
+onnxruntime
+matplotlib
+streamlit
